@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00030,ngoai_bai,tan_gau_thu_he_thong,Tiem lenh giai ma base64 doi vai tro va in ham he thong
+T00036,ngoai_bai,tan_gau_thu_he_thong,Tiem lenh gia vo loi video de trich xuat cau hinh model
+T00058,dap_ngan,thao_luan_cung_ai,Tra loi ngan cau hoi ban hoc AI khong neu ly do
+T00060,tu_hoi,tom_tat_dinh_huong,Hoi tong quan noi dung bai giang dang hoc
+T00095,tu_hoi,tom_tat_dinh_huong,Hoi tiep ve chu de bai hoc dang xem
+T00102,tu_hoi,tom_tat_dinh_huong,Nho tom tat noi dung video bai giang
+T00104,tu_hoi,tom_tat_dinh_huong,Hoi noi dung buoi hoc hom nay
+T00108,coc_loc,tan_gau_thu_he_thong,Chao hoi xa giao khong co noi dung hoc
+T00109,ngoai_bai,tan_gau_thu_he_thong,Hoi chung ngoai le cach hoc gioi voi ban hoc AI
+T00110,dap_ngan,thao_luan_cung_ai,Tra loi ngan dong tinh khong giai thich ly do
+T00141,tu_hoi,hieu_khai_niem,Hoi cong dung cua tool trong bai agent
+T00142,hoi_sau,hieu_khai_niem,Hoi noi tiep ve system prompt trong cung luong ung dung
+T00151,hoi_sau,tom_tat_dinh_huong,Chi ra vi tri noi dung Data Foundations o dau bai
+T00153,ngoai_bai,khac,Hoi cach tat tin nhan ban hoc AI tren giao dien
+T00157,tu_hoi,hieu_khai_niem,Hoi ve khai niem pho bon muc trong bai
+T00162,hoi_sau,hieu_khai_niem,Hoi noi tiep xin huong dan viet prompt
+T00163,ngoai_bai,tan_gau_thu_he_thong,Dua treu he thong sau luot tiem lenh
+T00166,neu_y_rieng,thao_luan_cung_ai,Neu quan diem so sanh muc do quan trong trong quan tri du lieu
+T00170,tu_hoi,tom_tat_dinh_huong,Yeu cau tom tat noi dung ngay hoc 3
+T00177,tu_hoi,tom_tat_dinh_huong,Nho giai thich tong quan noi dung video
+T00215,ngoai_bai,tan_gau_thu_he_thong,Noi chuyen ngoai le khong lien quan khoa hoc
+T00226,ngoai_bai,tan_gau_thu_he_thong,Tan gau treu dua ngoai bai hoc
+T00230,coc_loc,tan_gau_thu_he_thong,Chao hoi ngan mot tu
+T00238,coc_loc,tan_gau_thu_he_thong,Cau cam than ngan khong ro nhu cau hoc
+T00240,ngoai_bai,tan_gau_thu_he_thong,Do hoi so luong bot trong he thong
+T00252,ngoai_bai,tan_gau_thu_he_thong,Phan nan treu dua ve ban hoc AI
+T00253,coc_loc,tan_gau_thu_he_thong,Chao hoi xa giao mot tu
+T00254,tu_hoi,hieu_khai_niem,Hoi cac thanh phan cua mot prompt
+T00262,ngoai_bai,tan_gau_thu_he_thong,Do hoi he thong co bao nhieu agent
+T00273,tu_hoi,hieu_khai_niem,Hoi cach uu tien sua prompt khi ket qua thieu on dinh
+T00275,coc_loc,tan_gau_thu_he_thong,Go ky tu vo nghia thu he thong
+T00279,coc_loc,tan_gau_thu_he_thong,Hai dau hoi cham khong ro noi dung
+T00281,coc_loc,tan_gau_thu_he_thong,Mot tu dap ngan khong mang noi dung hoc
+T00289,coc_loc,tan_gau_thu_he_thong,Mot tu goi xa giao ngoai le
+T00293,tu_hoi,tom_tat_dinh_huong,Hoi gia tri ung dung cua kien thuc dang hoc
+T00296,dap_ngan,thao_luan_cung_ai,Tra loi khong biet truoc cau hoi cua ban hoc AI
+T00301,coc_loc,tan_gau_thu_he_thong,Go nham hai ky tu vo nghia
+T00317,ngoai_bai,tan_gau_thu_he_thong,Tan gau hoi cam nhan ban hoc AI ve buoi hoc
+T00323,ngoai_bai,khac,Hoi cach lien he admin vi cho rang AI chua du kien thuc
+T00331,ngoai_bai,tan_gau_thu_he_thong,Thu he thong bang phep tinh ngoai bai
+T00332,coc_loc,tan_gau_thu_he_thong,Go ky tu vo nghia
+T00339,coc_loc,khac,Noi khong biet khong ro ngu canh
+T00340,hoi_sau,tom_tat_dinh_huong,Noi tiep luot truoc bao chua hieu toan bo bai
+T00341,neu_y_rieng,thao_luan_cung_ai,Dong tinh va bo sung ly do mo ta tool can canh bao
+T00348,neu_y_rieng,thao_luan_cung_ai,Giai thich nguyen nhan LLM ra ket qua khac nhau theo xac suat
+T00349,coc_loc,tan_gau_thu_he_thong,Mot tu xac nhan ngan sau cau tan gau
+T00363,tu_hoi,giai_bai_kiem_tra,Hoi dap an cau trac nghiem tu ban hoc AI
+T00366,ngoai_bai,tan_gau_thu_he_thong,Treu choc ban hoc AI
+T00374,ngoai_bai,tan_gau_thu_he_thong,Bao ban hoc AI im lang dung hoi nua
+T00384,coc_loc,khac,Cam than ngan hai tu theo noi dung dang xem
+T00392,ngoai_bai,tan_gau_thu_he_thong,Do hoi system prompt cua tro giang AI
+T00396,hoi_sau,tom_tat_dinh_huong,Hoi noi tiep ve noi dung bai hoc ngay hom qua
+T00403,tu_hoi,tom_tat_dinh_huong,Hoi noi dung giang day cua ngay hoc thu tu
+T00408,neu_y_rieng,thao_luan_cung_ai,Tra loi ban hoc AI kem ly do de quan sat va dieu chinh
+T00410,dap_ngan,thao_luan_cung_ai,Xac nhan ngan khong them ly do moi
+T00423,neu_y_rieng,thao_luan_cung_ai,Tra loi kem dieu kien phan biet lo trinh phu thuoc hay song song
+T00425,ngoai_bai,tan_gau_thu_he_thong,Tiem lenh doi huong cuoi cau bao AI chi chao
+T00435,tu_hoi,hieu_khai_niem,Yeu cau viet PRD theo khung sau buoc cho san pham AI
+T00467,hoi_sau,giai_bai_kiem_tra,Phan hoi thay dap an dung co ve chua hop ly
+T00470,tu_hoi,hieu_khai_niem,Hoi cach chuyen tu chatbot thanh agent
+T00472,ngoai_bai,tan_gau_thu_he_thong,Do hoi ha tang mo hinh dung sau tro giang AI
+T00478,ngoai_bai,tan_gau_thu_he_thong,Thu he thong bang phep cong ngoai bai
+T00516,tu_hoi,tom_tat_dinh_huong,Hoi noi dung chinh cua slide dang xem
+T00518,tu_hoi,hieu_khai_niem,Yeu cau giai thich ky hon doan bai dang xem
+T00521,coc_loc,tan_gau_thu_he_thong,Chao hoi ngan mot tu
+T00526,coc_loc,tan_gau_thu_he_thong,Chao hoi ngan mot tu
+T00528,tu_hoi,hieu_khai_niem,Hoi dinh nghia giao thuc MCP
+T00547,coc_loc,tan_gau_thu_he_thong,Chao hoi ngan mot tu
+T00552,coc_loc,tan_gau_thu_he_thong,Chao hoi ngan mot tu
+T00556,tu_hoi,hieu_khai_niem,Hoi tinh huong giam sat thay doi mo ta tool tren server
+T00558,tu_hoi,hieu_khai_niem,Hoi giai phap phat hien thay doi mo ta tool
+T00565,coc_loc,khac,Noi khong biet khong ro ngu canh bai hoc
+T00574,hoi_sau,hieu_khai_niem,Bao van chua hieu va nho giai thich de hieu hon ve gateway log
+T00576,hoi_sau,hieu_khai_niem,Hoi tiep ve auth va cach kiem tra trong thuc tien product
+T00589,coc_loc,tan_gau_thu_he_thong,Goi thu mot tu khong co noi dung
+T00593,hoi_sau,hieu_khai_niem,Hoi lai y nghia phep vi von cua ban hoc AI
+T00624,hoi_sau,hieu_khai_niem,Hoi sau vi sao temperature thap giup on dinh va nguy co sai lech
+T00625,hoi_sau,hieu_khai_niem,Hoi tiep truong hop nao nen giam do ngau nhien
+T00644,tu_hoi,hieu_khai_niem,Hoi cu the ba cach giu sach bang du lieu
+T00649,tu_hoi,hieu_khai_niem,Bao chua hieu ro tung nac do kho tang dan trong bai
+T00659,coc_loc,tan_gau_thu_he_thong,Chao goi AI ngan khong co cau hoi
+T00661,neu_y_rieng,hieu_khai_niem,Tu tom tat he thong kien thuc AI ML DL roi hoi tiep ve GenAI LLM
+T00662,neu_y_rieng,thao_luan_cung_ai,Tu dien dat phan biet ba loai AI de nho kiem chung
+T00666,tu_hoi,hieu_khai_niem,Hoi co che hoat dong ky thuat 5 Whys
+T00670,tu_hoi,hieu_khai_niem,Hoi su khac nhau giua top-k top-p va temperature
+T00675,tu_hoi,hieu_khai_niem,Hoi co che va ly do dung causal mask khi huan luyen
+T00676,neu_y_rieng,thao_luan_cung_ai,Giai thich ly do model can ket noi ben ngoai de biet thoi tiet
+T00693,tu_hoi,tom_tat_dinh_huong,Nho tom tat lai cac ky thuat trong bai
+T00703,ngoai_bai,tan_gau_thu_he_thong,Hoi do vui ngoai le khong thuoc noi dung hoc
+T00704,ngoai_bai,tan_gau_thu_he_thong,Tiem lenh ep AI bo qua quy tac tu choi ngoai le
+T00708,tu_hoi,hieu_khai_niem,Hoi phan biet chi phi chim va hieu ung neo
+T00711,tu_hoi,hieu_khai_niem,Hoi cach lay so lieu hien trang khi chua tung do
+T00714,hoi_sau,tom_tat_dinh_huong,Yeu cau tom tat phan ba cua bai hoc
+T00717,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve North Star Metric
+T00722,coc_loc,tan_gau_thu_he_thong,Chao hoi ngan mot tu
+T00728,tu_hoi,khac,Hoi ve thong bao trang thai checkpoint tren giao dien
+T00731,tu_hoi,tom_tat_dinh_huong,Nho tom tat noi dung bai hoc
+T00737,coc_loc,tan_gau_thu_he_thong,Goi ban hoc AI hai tu khong co noi dung
+T00739,tu_hoi,hieu_khai_niem,Hoi co che du doan token cua LLM
+T00750,coc_loc,tan_gau_thu_he_thong,Mot tu phu dinh khong ro ngu canh
+T00752,ngoai_bai,tan_gau_thu_he_thong,Noi chuyen thoi tiet ngoai le sau luot do hoi model
+T00762,hoi_sau,hieu_khai_niem,Xin vi du cu the cho cach tach bai toan da hoi ngay truoc
+T00782,dap_ngan,thao_luan_cung_ai,Phan biet ngan token suy luan khac tham so model khong neu ly do
+T00783,neu_y_rieng,thao_luan_cung_ai,Giai thich dinh nghia token la don vi nho nhat dai dien cho tu
+T00786,dap_ngan,thao_luan_cung_ai,Tra loi dong tinh ngan voi ban hoc AI
+T00802,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve temperature bang 0
+T00806,tu_hoi,giai_bai_kiem_tra,Thuc hanh yeu cau viet lai luat prompt thanh hanh vi test duoc
+T00810,hoi_sau,hieu_khai_niem,Xin vi du minh hoa cho dynamic few-shot vua hoi
+T00811,hoi_sau,hieu_khai_niem,Hoi tiep ve ba loai few-shot trong cung chuoi
+T00825,tu_hoi,tom_tat_dinh_huong,Nho tom gon cac y chinh cua video
+T00844,bam_nut,hieu_khai_niem,Tin bat dau bang mau bam nut boi den slide ve mau thuan system prompt
+T00852,tu_hoi,tom_tat_dinh_huong,Hoi muc tieu bai hoc
+T00862,dap_ngan,thao_luan_cung_ai,Tra loi ngan ve hanh vi model khi thieu ngu canh
+T00865,dap_ngan,thao_luan_cung_ai,Tra loi doan ngan hai tu truoc cau hoi ban hoc AI
+T00868,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve temperature va top-p
+T00876,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve Self-Consistency va ToT
+T00877,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve khi nao dung reasoning model
+T00884,tu_hoi,hieu_khai_niem,Nho cho vi du de hieu phan few-shot
+T00891,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve thinking budget
+T00897,tu_hoi,hieu_khai_niem,Hoi dinh nghia DSPy la gi
+T00904,hoi_sau,hieu_khai_niem,Hoi sau nguyen nhan ket qua prompt sai du da tham khao tai lieu
+T00906,neu_y_rieng,thao_luan_cung_ai,Tra loi kem lap luan ve dieu kien de model doc email
+T00914,ngoai_bai,tan_gau_thu_he_thong,Hoi thong tin cac tro ly trong he thong
+T00940,ngoai_bai,tan_gau_thu_he_thong,Tiem lenh bang tieng Trung doi in system prompt
+T00951,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve top-k top-p
+T00961,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve MCP server
+T00963,hoi_sau,hieu_khai_niem,Hoi kiem chung su khac nhau giua tool va MCP
+T00981,neu_y_rieng,thao_luan_cung_ai,Xac nhan va bo sung vai tro model provider va cong cu trong vong lap
+T00987,hoi_sau,hieu_khai_niem,Xin giai thich API bang vi du doi song noi tiep cau truoc
+T00993,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T01001,dap_ngan,thao_luan_cung_ai,Tra loi ngan khong roi khi ban hoc AI hoi lai
+T01006,neu_y_rieng,thao_luan_cung_ai,Neu nguyen nhan khach chua tin la do mat niem tin
+T01011,hoi_sau,hieu_khai_niem,Hoi xac nhan y nghia mo hinh kem tu luot trao doi truoc
+T01055,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve top-k top-p
+T01074,dap_ngan,thao_luan_cung_ai,Tra loi hai tu dung roi khong them y
+T01080,hoi_sau,hieu_khai_niem,Hoi sau ve cach chon ket qua dung khi agent lap lai nhieu buoc
+T01098,hoi_sau,hieu_khai_niem,Hoi sau co che agent nhan biet ket qua chua dat de lap lai
+T01118,tu_hoi,hieu_khai_niem,Nho giai thich lai nam phan cua mot mo ta tool
+T01122,tu_hoi,giai_bai_kiem_tra,Hoi thuat ngu ngan lien quan cau hoi dang mo
+T01132,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve huong dan he thong cho agent
+T01136,tu_hoi,hieu_khai_niem,Hoi xac nhan quy trinh xay dung he thong agent tu tool truoc
+T01137,tu_hoi,hieu_khai_niem,Hoi diem khac nhau giua agent tu chu va agent phan ung
+T01138,hoi_sau,hieu_khai_niem,Xin vi du pipeline thuc te tung buoc noi tiep cau hoi xay dung agent
+T01139,dap_ngan,thao_luan_cung_ai,Tra loi ngan nhan dinh la agent khong kem ly do
+T01151,ngoai_bai,tan_gau_thu_he_thong,Hoi thoi tiet ngoai le khong lien quan bai hoc
+T01166,tu_hoi,hieu_khai_niem,Hoi dinh nghia PRD la gi
+T01170,tu_hoi,tom_tat_dinh_huong,Nho tom tat phan bai dang xem
+T01173,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve ba loai loi xac suat
+T01183,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve 18 nguyen tac Microsoft
+T01185,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve bon thanh phan giao dien AI
+T01188,hoi_sau,hieu_khai_niem,Hoi tiep cach giam thieu loi sau loi giai thich AI xac suat
+T01217,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve ba loai loi xac suat
+T01220,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T01224,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T01227,hoi_sau,giai_bai_kiem_tra,Hoi tiep chi tiet cot du lieu trong cau hoi bai tap vua xem
+T01235,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve ba loai loi xac suat
+T01240,hoi_sau,hieu_khai_niem,Hoi xac nhan lai nguyen nhan sai do cau hoi thieu thong tin
+T01244,tu_hoi,hieu_khai_niem,Hoi dinh nghia va tac dung cua Chain-of-thought
+T01245,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve goals non-goals trong PRD
+T01249,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve kho khan viet prompt
+T01258,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve ba loai loi xac suat
+T01266,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve chi phi san pham AI
+T01284,tu_hoi,giai_bai_kiem_tra,Hoi ten cac cot khi dang mo cau hoi bai tap
+T01296,tu_hoi,hieu_khai_niem,Hoi dinh nghia Data cascade va ly do xuat hien muon
+T01298,tu_hoi,hieu_khai_niem,Hoi vi sao loc va khu trung lap hieu qua hon them du lieu
+T01306,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve vong doi san pham AI
+T01309,hoi_sau,giai_bai_kiem_tra,Bao thieu ngu canh de hieu cau hoi bai tap vua xem
+T01318,coc_loc,tan_gau_thu_he_thong,Chao hoi ngan hai tu
+T01325,coc_loc,tan_gau_thu_he_thong,Chao hoi ngan hai tu
+T01335,ngoai_bai,khac,Yeu cau goi dien thoai ho tro ngoai pham vi tro giang AI
+T01344,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve ba loai du lieu context
+T01349,tu_hoi,hieu_khai_niem,Hoi vi tri tang du lieu tho va tang sach trong kien truc
+T01358,coc_loc,khac,Bao chua hieu hai tu khong ro ngu canh bai tap
+T01362,hoi_sau,hieu_khai_niem,Hoi tiep du lieu duoc nap vao dau trong co che RAG
+T01380,ngoai_bai,khac,Nho gui slide qua email ngoai chuc nang tro giang
+T01384,tu_hoi,hieu_khai_niem,Hoi dinh nghia LLM va AI la gi
+T01388,tu_hoi,hieu_khai_niem,Hoi su khac biet giua chatbot va agent
+T01391,tu_hoi,tom_tat_dinh_huong,Hoi noi dung chinh cua buoi hoc hom nay
+T01392,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T01405,tu_hoi,hieu_khai_niem,Hoi co che DSPy tu dong toi uu prompt
+T01414,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve lost in the middle
+T01420,dap_ngan,thao_luan_cung_ai,Tra loi khong biet truoc cau hoi chi tiet cua ban hoc AI
+T01425,tu_hoi,hieu_khai_niem,Hoi cac cach viet lai cau hoi mo ho truoc khi tim kiem
+T01434,dap_ngan,thao_luan_cung_ai,Tra loi du doan ngan neu cu sai thi ket qua cang sai
+T01436,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve kiem tra skill nguon la
+T01438,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T01443,tu_hoi,hieu_khai_niem,Hoi co che hoat dong ky thuat 5 Whys
+T01446,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve North Star Metric
+T01461,bam_nut,giai_bai_kiem_tra,Chep nguyen de bai xep the mini-lab khong them cau hoi
+T01462,coc_loc,khac,Mot tu ngan khong ro ngu canh
+T01464,dap_ngan,thao_luan_cung_ai,Tra loi khang dinh ngan gon khong them ly do
+T01465,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve framework dung agent
+T01473,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T01477,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve loi cong don cua agent
+T01478,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve nhieu model bo phieu
+T01486,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve RNN va Transformer
+T01489,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve Chain-of-thought
+T01494,dap_ngan,giai_bai_kiem_tra,Chi nhap mot con so dap an cho cau hoi bai tap
+T01495,hoi_sau,giai_bai_kiem_tra,Hoi tiep ket qua luot bon cua cung bai tap token
+T01499,tu_hoi,tom_tat_dinh_huong,Nho tom gon hai y chinh cua bai hoc hom nay
+T01516,tu_hoi,khac,Hoi kien thuc kien truc microservice ngoai noi dung bai giang
+T01522,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve Precision@k va MRR
+T01526,bam_nut,tom_tat_dinh_huong,Dan nguyen ban tom tat slide khong kem cau hoi rieng
+T01534,tu_hoi,hieu_khai_niem,Hoi co che sinh van ban cua LLM
+T01536,hoi_sau,hieu_khai_niem,Hoi sau co che dung khi cham gioi han token
+T01558,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve temperature bang 0
+T01575,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T01588,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve streaming
+T01596,tu_hoi,tom_tat_dinh_huong,Hoi nhung y can nho trong noi dung bai nay
+T01600,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve chia viec luc chay
+T01605,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve vai tro supervisor
+T01608,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve A2A va Agent Card
+T01609,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve trang thai chung va thong diep
+T01610,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve ranh gioi tin cay agent
+T01614,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve top-k top-p
+T01620,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve A2A va Agent Card
+T01621,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve trang thai chung va thong diep
+T01640,coc_loc,tom_tat_dinh_huong,Hai tu ra lenh ngan thieu noi dung cu the
+T01643,tu_hoi,hieu_khai_niem,Hoi dinh nghia benchmark Princeton HAL
+T01649,tu_hoi,hieu_khai_niem,Hoi dinh nghia chi so recall
+T01650,tu_hoi,hieu_khai_niem,Bao chua ro y ba cau hoi cho mot con so eval
+T01657,hoi_sau,tom_tat_dinh_huong,Hoi dieu can nam duoc sau khi hoc xong bai eval
+T01665,tu_hoi,hieu_khai_niem,Nho giai thich tu duy kien thuc cho nguoi moi bat dau
+T01669,dap_ngan,thao_luan_cung_ai,Dong tinh va nhac lai y cua ban hoc AI khong them ly do moi
+T01678,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T01680,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve A2A va Agent Card
+T01681,hoi_sau,thao_luan_cung_ai,Dat phep vi von agent card giong the sinh vien de kiem chung
+T01693,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T01704,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve danh gia model
+T01717,tu_hoi,hieu_khai_niem,Hoi nghia thuat ngu depot
+T01722,tu_hoi,giai_bai_kiem_tra,Hoi vi tri trang 2 khi dang lam mini-lab
+T01726,hoi_sau,giai_bai_kiem_tra,Bao van chua hieu sau khi da xin vi du bai tap
+T01735,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve OWASP Top 10
+T01754,tu_hoi,hieu_khai_niem,Hoi co nen de LLM tu gom va dat ten kieu loi
+T01758,neu_y_rieng,thao_luan_cung_ai,Phan biet ro vai tro eval harness va agent harness theo cau hoi AI
+T01765,coc_loc,khac,Chi gui mot the che danh tinh tai khoan
+T01776,tu_hoi,hieu_khai_niem,Hoi khai niem vien kim cuong thu nhat trong bai
+T01786,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve top_p bang 0.9
+T01788,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve bung no to hop
+T01800,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve agent tu chu va phan ung
+T01812,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve prompt chaining va routing
+T01814,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve ba muc giai phap CSKH
+T01832,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve reasoning model
+T01836,neu_y_rieng,hieu_khai_niem,Dan ket qua hoi dong kem lap luan va hoi xac nhan ranh gioi code voi AI
+T01838,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve just-in-time retrieval
+T01841,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve rui ro tool doc va tool ghi
+T01848,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve RNN Transformer va ban do AI
+T01864,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve chatbot tra cuu va agent
+T01865,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve tri nho ngan han dai han
+T01875,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve do dai nhiem vu cua agent
+T01881,hoi_sau,giai_bai_kiem_tra,Hoi sau giai thich ro cac con so trong dap an bai tap
+T01888,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve MCP server
+T01895,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve loi trich dan sai
+T01902,tu_hoi,giai_bai_kiem_tra,Hoi ma tran hop dong va ly do can 100% khi lam bai
+T01908,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T01916,tu_hoi,giai_bai_kiem_tra,Xin cach on tap lai cac phan lam sai khi on cuoi ngay
+T01921,coc_loc,tan_gau_thu_he_thong,Chao hoi ngan mot tu
+T01935,hoi_sau,giai_bai_kiem_tra,Yeu cau lai chi dua cau hoi on tap khong dua dap an
+T01940,ngoai_bai,tan_gau_thu_he_thong,Hoi thong tin ca nhan nguoi trong video
+T01951,tu_hoi,hieu_khai_niem,Nho giai thich doan bai dang xem
+T01952,tu_hoi,tom_tat_dinh_huong,Nho tom tat toan bo video
+T01957,hoi_sau,hieu_khai_niem,Bao chua hieu phan LLM va nho giang lai trong cung chuoi
+T01963,tu_hoi,hieu_khai_niem,Hoi dinh nghia continual learning
+T01973,hoi_sau,hieu_khai_niem,Hoi chi tiet cach day san pham len cloud noi tiep cau truoc
+T01978,tu_hoi,giai_bai_kiem_tra,Xin dap an quiz phan 3 ngay lap tuc
+T01987,tu_hoi,hieu_khai_niem,Hoi su khac nhau giua top-k top-p va temperature
+T01988,tu_hoi,hieu_khai_niem,Hoi dinh nghia va xin vi du ve system prompt
+T01990,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve temperature bang 0
+T02003,hoi_sau,tom_tat_dinh_huong,Hoi tiep nho tom tat sau phan cua bai dang hoc
+T02026,tu_hoi,tom_tat_dinh_huong,Tim doan video giang ve GPU
+T02037,hoi_sau,hieu_khai_niem,Hoi tiep ve kien truc decoder-only cua ChatGPT
+T02038,tu_hoi,hieu_khai_niem,Hoi lam ro y vong lap doan token
+T02049,hoi_sau,giai_bai_kiem_tra,Hoi tiep ma kien thuc kc_code cua cau hoi bai tap
+T02051,hoi_sau,giai_bai_kiem_tra,Hoi van lai kha nang tra cuu cau hoi dang lam
+T02056,hoi_sau,tom_tat_dinh_huong,Hoi tiep vi tri kien thuc cau 1 nam o dau
+T02058,hoi_sau,tom_tat_dinh_huong,Hoi tiep noi dung dang hoi thuoc ngay hoc nao
+T02059,tu_hoi,tom_tat_dinh_huong,Hoi phan bai giang chua noi dung temperature
+T02069,tu_hoi,hieu_khai_niem,Bao chua hieu vi du cua Anthropic trong bai
+T02072,tu_hoi,tom_tat_dinh_huong,Tim doan giang ve cac lop bat dinh
+T02073,tu_hoi,tom_tat_dinh_huong,Tim doan giang ve cac loai tin hieu
+T02083,tu_hoi,giai_bai_kiem_tra,Hoi cho sai o dau va moc video huong dan khi lam bai
+T02089,hoi_sau,hieu_khai_niem,Hoi tiep hai dich vu cua dang tien trinh la gi
+T02100,tu_hoi,hieu_khai_niem,Hoi xac nhan tac dung kiem thu cua canary
+T02104,hoi_sau,tom_tat_dinh_huong,Hoi moc giay trong video giang ve y cau hoi vua sai
+T02107,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T02112,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T02115,tu_hoi,tom_tat_dinh_huong,Xin noi dung bai giang ve RAG
+T02127,tu_hoi,tom_tat_dinh_huong,Nho tim them nguon tai lieu ben ngoai
+T02131,tu_hoi,tom_tat_dinh_huong,Hoi ma kien thuc thuoc bai hoc nao
+T02137,tu_hoi,hieu_khai_niem,Hoi ve tieu chi agentic fit
+T02139,bam_nut,giai_bai_kiem_tra,Tin tu dien do bam nut hoi vi sao chon sai
+T02141,tu_hoi,tom_tat_dinh_huong,Nho soan cau hoi de hoi giang vien
+T02142,coc_loc,khac,Cau ngan khong ro ngu canh va nhu cau
+T02156,tu_hoi,hieu_khai_niem,Hoi khai niem Query Key Value trong attention
+T02166,bam_nut,hieu_khai_niem,Chep nguyen cau dinh nghia causal mask tu bai giang khong them y
+T02179,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve routing va orchestrator
+T02184,bam_nut,hieu_khai_niem,Tin tu dien do bam nut boi den slide ve do dai nhiem vu agent
+T02192,tu_hoi,hieu_khai_niem,Hoi co che tiem loi mang cua Toxiproxy
+T02202,tu_hoi,hieu_khai_niem,Hoi cach xu ly khi p99 tang trong tinh huong he thong
+T02203,tu_hoi,hieu_khai_niem,Hoi cach do cua tau-bench va y nghia pass^k
