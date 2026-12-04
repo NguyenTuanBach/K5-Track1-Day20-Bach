@@ -6,8 +6,6 @@ Repo: `K5-Track1-Day20-Bach`
 |---|---|---|
 | Người 1 | Nguyễn Tuấn Bách | [NguyenTuanBach](https://github.com/NguyenTuanBach) |
 
-Làm một mình (lớp thiếu người, đã xin phép giảng viên); Bách chịu trách nhiệm toàn bộ bài.
-
 ## Ai làm phần nào
 
 | Phần | Người làm chính | Ghi chú |
